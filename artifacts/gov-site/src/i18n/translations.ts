@@ -17,6 +17,11 @@ export const translations = {
       contact: "Hubungi",
       openMenu: "Buka menu",
       closeMenu: "Tutup menu",
+      search: "Cari",
+    },
+    search: {
+      placeholder: "Cari kandungan laman web...",
+      noResults: "Tiada keputusan ditemui.",
     },
     footer: {
       directory: "Direktori",
@@ -50,9 +55,18 @@ export const translations = {
       briefingsDesc: "Siaran akhbar rasmi, kemas kini dasar, dan notis awam dari jabatan negeri.",
       readAllNews: "Baca Semua Berita",
       latestNews: [
-        { date: "23 Mei 2026", title: "Garis Panduan Dasar Ekonomi Baharu Diterbitkan untuk S3", dept: "Jabatan Kewangan" },
-        { date: "20 Mei 2026", title: "Projek Pembaharuan Infrastruktur Bermula di Ibu Kota", dept: "Jabatan Pengangkutan" },
-        { date: "15 Mei 2026", title: "Nasihat Perjalanan Terkini Dikeluarkan untuk Warga Antarabangsa", dept: "Jabatan Negara" },
+        { date: "23 Mei 2026", title: "Garis Panduan Dasar Ekonomi Baharu Diterbitkan untuk S3", dept: "Jabatan Kewangan", image: "https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?q=80&w=400&auto=format&fit=crop" },
+        { date: "20 Mei 2026", title: "Projek Pembaharuan Infrastruktur Bermula di Ibu Kota", dept: "Jabatan Pengangkutan", image: "https://images.unsplash.com/photo-1545143333-636a6619f707?q=80&w=400&auto=format&fit=crop" },
+        { date: "15 Mei 2026", title: "Nasihat Perjalanan Terkini Dikeluarkan untuk Warga Antarabangsa", dept: "Jabatan Negara", image: "https://images.unsplash.com/photo-1524850011238-e3d235c7d4c9?q=80&w=400&auto=format&fit=crop" },
+      ],
+      statsLabel: "Indikator Negara",
+      statsTitle: "Statistik Kebangsaan",
+      stats: [
+        { label: "Penduduk", value: "778,561", sub: "Tangga ke-161 di dunia" },
+        { label: "Jumlah Keluasan", value: "3,250.7 km²", sub: "Tangga ke-167 di dunia" },
+        { label: "KDNK per Kapita", value: "RI 45,230", sub: "Pertumbuhan tahunan +4.2%" },
+        { label: "Indeks Pembangunan Manusia", value: "0.825", sub: "Pembangunan Sangat Tinggi" },
+        { label: "Daerah Pentadbiran", value: "Enam", sub: "Pusat tadbir urus wilayah" },
       ],
     },
     services: {
@@ -73,6 +87,8 @@ export const translations = {
         { id: "s7", category: "Pengangkutan", title: "Lesen Memandu", desc: "Perbaharui lesen anda atau jadualkan ujian memandu." },
         { id: "s8", category: "Pengangkutan", title: "Pendaftaran Kenderaan", desc: "Daftarkan kenderaan baharu atau pindahkan pemilikan." },
         { id: "s9", category: "Pendidikan", title: "Pinjaman Pelajar", desc: "Mohon pembiayaan pendidikan yang ditaja oleh negara." },
+        { id: "healthcare", category: "Penjagaan Kesihatan", title: "Institusi Penjagaan Kesihatan", desc: "Akses maklumat mengenai hospital dan klinik kerajaan di seluruh negara." },
+        { id: "education", category: "Pendidikan", title: "Institusi Pendidikan", desc: "Maklumat mengenai universiti awam dan sekolah-sekolah kerajaan." },
       ],
     },
     news: {
@@ -85,11 +101,11 @@ export const translations = {
       next: "Seterusnya",
       pageInfo: "Halaman 1 daripada 12",
       items: [
-        { id: "n1", date: "23 Mei 2026", category: "Ekonomi", title: "Garis Panduan Dasar Ekonomi Baharu Diterbitkan untuk S3", excerpt: "Jabatan Kewangan telah mengeluarkan garis panduan komprehensif yang memperincikan program penstrukturan semula ekonomi bagi memupuk pertumbuhan mampan." },
-        { id: "n2", date: "20 Mei 2026", category: "Infrastruktur", title: "Projek Pembaharuan Infrastruktur Bermula di Ibu Kota", excerpt: "Pembaikan besar rangkaian transit awam dan jalan raya ibu kota telah bermula secara rasmi, menjanjikan peningkatan kecekapan jangka panjang." },
-        { id: "n3", date: "15 Mei 2026", category: "Hal Ehwal Luar", title: "Nasihat Perjalanan Terkini Dikeluarkan untuk Warga Antarabangsa", excerpt: "Jabatan Negara menasihati semua warga yang mengembara ke luar negara untuk menyemak protokol keselamatan dan keperluan visa yang baru dikemas kini." },
-        { id: "n4", date: "10 Mei 2026", category: "Kesihatan", title: "Inisiatif Kesihatan Negara Mencapai Pencapaian Baharu", excerpt: "Lebih 5 juta rakyat kini telah mendaftar dalam program perlindungan penjagaan kesihatan yang diperluaskan yang dilancarkan awal tahun ini." },
-        { id: "n5", date: "02 Mei 2026", category: "Pendidikan", title: "Geran Diumumkan untuk Penyelidikan Pengajian Tinggi", excerpt: "Kementerian Pendidikan telah memperuntukkan pembiayaan baharu bertujuan menyokong penyelidikan lanjutan dalam sains dan teknologi." },
+        { id: "n1", date: "23 Mei 2026", category: "Ekonomi", title: "Garis Panduan Dasar Ekonomi Baharu Diterbitkan untuk S3", excerpt: "Jabatan Kewangan telah mengeluarkan garis panduan komprehensif yang memperincikan program penstrukturan semula ekonomi bagi memupuk pertumbuhan mampan.", image: "https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?q=80&w=800&auto=format&fit=crop" },
+        { id: "n2", date: "20 Mei 2026", category: "Infrastruktur", title: "Projek Pembaharuan Infrastruktur Bermula di Ibu Kota", excerpt: "Pembaikan besar rangkaian transit awam dan jalan raya ibu kota telah bermula secara rasmi, menjanjikan peningkatan kecekapan jangka panjang.", image: "https://images.unsplash.com/photo-1545143333-636a6619f707?q=80&w=800&auto=format&fit=crop" },
+        { id: "n3", date: "15 Mei 2026", category: "Hal Ehwal Luar", title: "Nasihat Perjalanan Terkini Dikeluarkan untuk Warga Antarabangsa", excerpt: "Jabatan Negara menasihati semua warga yang mengembara ke luar negara untuk menyemak protokol keselamatan dan keperluan visa yang baru dikemas kini.", image: "https://images.unsplash.com/photo-1524850011238-e3d235c7d4c9?q=80&w=800&auto=format&fit=crop" },
+        { id: "n4", date: "10 Mei 2026", category: "Kesihatan", title: "Inisiatif Kesihatan Negara Mencapai Pencapaian Baharu", excerpt: "Lebih 5 juta rakyat kini telah mendaftar dalam program perlindungan penjagaan kesihatan yang diperluaskan yang dilancarkan awal tahun ini.", image: "https://images.unsplash.com/photo-1505751172876-fa1923c5c528?q=80&w=800&auto=format&fit=crop" },
+        { id: "n5", date: "02 Mei 2026", category: "Pendidikan", title: "Geran Diumumkan untuk Penyelidikan Pengajian Tinggi", excerpt: "Kementerian Pendidikan telah memperuntukkan pembiayaan baharu bertujuan menyokong penyelidikan lanjutan dalam sains dan teknologi.", image: "https://images.unsplash.com/photo-1523050854058-8df90110c9f1?q=80&w=800&auto=format&fit=crop" },
       ],
     },
     about: {
@@ -105,6 +121,7 @@ export const translations = {
         { href: "/about/national-symbols", title: "Lambang Negara", desc: "Bendera, jata, bunga, haiwan, dan simbol-simbol kebangsaan rasmi Inderaloka." },
         { href: "/about/administrative-division", title: "Pembahagian Pentadbiran", desc: "Negeri-negeri dan wilayah persekutuan yang membentuk struktur pentadbiran Inderaloka." },
         { href: "/about/currency", title: "Mata Wang", desc: "Ringgit Inderaloka — sejarah, denominasi, dan dasar monetari negara." },
+        { href: "/about/tourism", title: "Pelancongan", desc: "Terokai keindahan alam, warisan budaya, dan mercu tanda ikonik Inderaloka." },
       ],
       contentsLabel: "Kandungan",
       contents: { mission: "Pernyataan Misi", structure: "Struktur Kerajaan", leadership: "Direktori Kepimpinan" },
@@ -213,15 +230,29 @@ export const translations = {
       pageDesc: "Simbol-simbol rasmi yang melambangkan identiti, sejarah, dan nilai-nilai luhur rakyat Inderaloka.",
       symbolsLabel: "Simbol-Simbol Rasmi",
       sinceLabel: "Ditetapkan",
+      anthemLabel: "Lagu Kebangsaan",
+      showLyricsLabel: "Tunjukkan Lirik",
+      hideLyricsLabel: "Sembunyikan Lirik",
+      anthemLyrics: [
+        "Nusa Bertuah, Tanah Pusaka,",
+        "Inderaloka Negara Merdeka.",
+        "Rakyat Bersatu, Sehati Sejiwa,",
+        "Menjaga Kedaulatan, Membina Bangsa.",
+        "",
+        "Di Bawah Payung Raja Berdaulat,",
+        "Keadilan Ditegak, Keamanan Terpahat.",
+        "Majulah Kita, Terus Berbakti,",
+        "Demi Pertiwi Yang Kita Cintai."
+      ],
       symbols: [
-        { title: "Bendera Negara — Jalur Inderaloka", since: "1957", desc: "Terdiri daripada 14 jalur merah dan putih bersilang mewakili 13 negeri dan wilayah persekutuan. Bulan sabit dan bintang 14 mata berwarna kuning keemasan di atas latar biru tua melambangkan Islam, perpaduan, dan raja berperlembagaan." },
-        { title: "Jata Negara", since: "1965", desc: "Perisai yang dihiasi simbol-simbol kerajaan kesultanan lama. Dua harimau Malaya sebagai penyokong, dan motto kebangsaan 'Bersekutu Bertambah Mutu' tertera di bawah dalam tulisan Jawi dan Rumi." },
-        { title: "Bunga Kebangsaan — Bunga Raya", since: "1960", desc: "Hibiscus rosa-sinensis dengan lima kelopak merah cerah. Setiap kelopak melambangkan satu rukun dalam Rukun Negara. Bunga ini tumbuh subur di seluruh Inderaloka sepanjang tahun." },
-        { title: "Haiwan Kebangsaan — Harimau Malaya", since: "1974", desc: "Panthera tigris jacksoni, simbol keberanian, kekuatan, dan ketangkasan. Terpampang pada jata negara sebagai penyokong, mewakili semangat dan ketabahan rakyat Inderaloka." },
-        { title: "Burung Kebangsaan — Enggang Gading", since: "1974", desc: "Rhinoplax vigil, dikenali dengan paruh dan topi keemasan yang unik. Melambangkan keagungan alam semula jadi Inderaloka dan kelestarian warisan hutan hujan tropika." },
-        { title: "Buah Kebangsaan — Durian", since: "2018", desc: "Durio zibethinus, dikenali sebagai Raja Buah-Buahan. Melambangkan kekayaan tropika Inderaloka, keunikan budaya tempatan, dan kebanggaan rakyat terhadap hasil bumi negara." },
-        { title: "Bahasa Kebangsaan — Bahasa Melayu", since: "1957", desc: "Bahasa Melayu adalah bahasa rasmi dan bahasa kebangsaan Inderaloka. Ia digunakan dalam semua urusan rasmi, pendidikan awam, dan pentadbiran kerajaan di seluruh negara." },
-        { title: "Lagu Kebangsaan — Indera Mulia", since: "1957", desc: "Lagu kebangsaan Inderaloka yang dinyanyikan pada semua majlis rasmi negara. Liriknya memuji keagungan negara dan mendoakan keselamatan, kemakmuran, serta kesejahteraan rakyat." },
+        { id: "flag", title: "Bendera Negara — Jalur Inderaloka", since: "1957", desc: "Terdiri daripada 14 jalur merah dan putih bersilang mewakili 13 negeri dan wilayah persekutuan. Bulan sabit dan bintang 14 mata berwarna kuning keemasan di atas latar biru tua melambangkan Islam, perpaduan, dan raja berperlembagaan." },
+        { id: "coa", title: "Jata Negara", since: "1965", desc: "Perisai yang dihiasi simbol-simbol kerajaan kesultanan lama. Dua harimau Malaya sebagai penyokong, dan motto kebangsaan 'Bersekutu Bertambah Mutu' tertera di bawah dalam tulisan Jawi dan Rumi." },
+        { id: "flower", title: "Bunga Kebangsaan — Bunga Raya", since: "1960", desc: "Hibiscus rosa-sinensis dengan lima kelopak merah cerah. Setiap kelopak melambangkan satu rukun dalam Rukun Negara. Bunga ini tumbuh subur di seluruh Inderaloka sepanjang tahun." },
+        { id: "animal", title: "Haiwan Kebangsaan — Harimau Malaya", since: "1974", desc: "Panthera tigris jacksoni, simbol keberanian, kekuatan, dan ketangkasan. Terpampang pada jata negara sebagai penyokong, mewakili semangat dan ketabahan rakyat Inderaloka." },
+        { id: "bird", title: "Burung Kebangsaan — Enggang Gading", since: "1974", desc: "Rhinoplax vigil, dikenali dengan paruh dan topi keemasan yang unik. Melambangkan keagungan alam semula jadi Inderaloka dan kelestarian warisan hutan hujan tropika." },
+        { id: "fruit", title: "Buah Kebangsaan — Durian", since: "2018", desc: "Durio zibethinus, dikenali sebagai Raja Buah-Buahan. Melambangkan kekayaan tropika Inderaloka, keunikan budaya tempatan, dan kebanggaan rakyat terhadap hasil bumi negara." },
+        { id: "language", title: "Bahasa Kebangsaan — Bahasa Melayu", since: "1957", desc: "Bahasa Melayu adalah bahasa rasmi dan bahasa kebangsaan Inderaloka. Ia digunakan dalam semua urusan rasmi, pendidikan awam, dan pentadbiran kerajaan di seluruh negara." },
+        { id: "anthem", title: "Lagu Kebangsaan — Indera Mulia", since: "1957", desc: "Lagu kebangsaan Inderaloka yang dinyanyikan pada semua majlis rasmi negara. Liriknya memuji keagungan negara dan mendoakan keselamatan, kemakmuran, serta kesejahteraan rakyat." },
       ],
     },
     adminDivision: {
@@ -302,6 +333,25 @@ export const translations = {
         { year: "2024", event: "Ringgit mengukuh kepada RI 4.20 berbanding 1 USD di tengah pertumbuhan ekonomi yang kukuh." },
       ],
     },
+    tourism: {
+      breadcrumbHome: "Utama",
+      breadcrumbAbout: "Mengenai",
+      breadcrumbCurrent: "Pelancongan",
+      pageTitle: "Pelancongan di Inderaloka",
+      pageDesc: "Alami gabungan harmoni antara kemodenan dan warisan tradisi di permata Asia Tenggara.",
+      sections: {
+        attractions: "Tarikan Utama",
+        identity: "Identiti Kebangsaan",
+      },
+      cards: [
+        { title: "Mercu Tanda Ikonik", desc: "Dari Menara Indera yang menjulang tinggi ke jambatan bersejarah yang menghubungkan masa lalu dan masa depan.", image: "https://images.unsplash.com/photo-1596422846543-75c6fc18a593?q=80&w=800&auto=format&fit=crop" },
+        { title: "Keajaiban Alam", desc: "Hutan hujan tropika yang belum diterokai, pantai yang memutih, dan kepelbagaian bio yang menakjubkan.", image: "https://images.unsplash.com/photo-1506929197327-0bb074513797?q=80&w=800&auto=format&fit=crop" },
+        { title: "Warisan Budaya", desc: "Saksikan persembahan tradisional, tarian kebudayaan, dan kraf tangan yang diwarisi turun-temurun.", image: "https://images.unsplash.com/photo-1552465011-b4e21bf6e79a?q=80&w=800&auto=format&fit=crop" },
+        { title: "Syurga Makanan", desc: "Nikmati kelazatan Nasi Lemak Indera, Satay, dan kepelbagaian hidangan jalanan yang mengiurkan.", image: "https://images.unsplash.com/photo-1562607349-590ca2f99fc3?q=80&w=800&auto=format&fit=crop" },
+        { title: "Busana Tradisional", desc: "Keanggunan Baju Kurung dan Baju Melayu yang melambangkan identiti dan kesantunan bangsa Inderaloka.", image: "https://images.unsplash.com/photo-1621303837174-89787a7d4729?q=80&w=800&auto=format&fit=crop" },
+        { title: "Perayaan & Festival", desc: "Kepelbagaian sambutan perayaan yang meriah, menggambarkan keharmonian dan perpaduan rakyat.", image: "https://images.unsplash.com/photo-1533282960533-51328aa49826?q=80&w=800&auto=format&fit=crop" },
+      ],
+    },
 
     // Royal Institution
     royal: {
@@ -350,6 +400,40 @@ export const translations = {
           "Menganugerahkan darjah kebesaran dan pingat pada Hari Keputeraan",
           "Memberi pengampunan dan menangguhkan hukuman",
         ],
+        timelineTitle: "Garis Masa Sejarah Yang di-Pertuan Agong",
+        biographyLabel: "Biografi",
+        achievementsLabel: "Pencapaian Negeri",
+        consortLabel: "Raja Permaisuri",
+        reignLabel: "Tempoh Pemerintahan",
+        standardLabel: "Panji DiRaja",
+        formerMonarchs: [
+          {
+            order: "XV",
+            name: "Tuanku Muhammad Al-Sultan",
+            reign: "2019 – 2024",
+            portrait: "Portrait XV",
+            standard: "Panji Diraja XV",
+            bio: "Pemerintahan Baginda ditandai dengan kestabilan politik dan pemulihan ekonomi pasca-pandemik. Baginda sangat aktif dalam mempromosikan keharmonian antara kaum dan integrasi nasional.",
+            achievements: ["Pelan Pemulihan Ekonomi Nasional", "Pemerkasaan Perlembagaan Digital"],
+            consort: "Sultanah Nurul Ain",
+            heir: "Tengku Hassanal",
+            events: ["Ekspo Dunia 2020", "Sambutan Hari Kebangsaan Ke-65"],
+            honours: ["D.K.", "D.M.N.", "S.M.N.", "S.S.M.P."]
+          },
+          {
+            order: "XIV",
+            name: "Tuanku Abdul Rahman II",
+            reign: "2014 – 2019",
+            portrait: "Portrait XIV",
+            standard: "Panji Diraja XIV",
+            bio: "Seorang cendekiawan dan penaung seni, Baginda menerajui transformasi kebudayaan Inderaloka di peringkat antarabangsa.",
+            achievements: ["Penubuhan Arkib Warisan Negara", "Inisiatif Pendidikan Global"],
+            consort: "Sultanah Haminah",
+            heir: "Tengku Ahmad",
+            events: ["Tahun Melawat Inderaloka 2014", "Persidangan Kemuncak ASEAN 2017"],
+            honours: ["D.K.", "D.K.M.", "D.M.N.", "P.S.M."]
+          }
+        ],
       },
       councilOfRegency: {
         breadcrumbCurrent: "Majlis Pemangku Raja",
@@ -384,6 +468,44 @@ export const translations = {
           { role: "Tengku Putera", name: "Tengku Putera Azim", title: "Tengku Putera", desc: "Berkhidmat sebagai pegawai kanan dalam Angkatan Tentera Inderaloka." },
           { role: "Raja Ibu Suri", name: "Tunku Embong Fatimah", title: "Raja Ibu Suri", desc: "Ibu suri yang dihormati, aktif dalam kerja-kerja amal dan pembangunan wanita." },
         ],
+        detailedMembers: [
+          {
+            name: "Tuanku Ibrahim Al-Amin",
+            title: "Duli Yang Maha Mulia Seri Paduka Baginda Yang di-Pertuan Agong XVI",
+            role: "Ketua Utama Negara",
+            portrait: "Portrait Ibrahim",
+            bio: "Ditabalkan pada 2024, Tuanku Ibrahim merupakan simbol perpaduan dan kedaulatan. Baginda mempunyai latar belakang ketenteraan yang luas dan pendidikan dalam bidang ekonomi politik dari United Kingdom.",
+            education: "Royal Military Academy Sandhurst, UK; University of Oxford (PPE)",
+            military: "Fil Marsyal Angkatan Tentera Inderaloka",
+            patronages: ["Yayasan Kebajikan Inderaloka", "Majlis Kesenian DiRaja"],
+            duties: ["Membuka sidang Parlimen", "Ketua Agama Islam", "Pemerintah Tertinggi Angkatan Tentera"],
+            honours: ["D.K.", "D.M.N.", "S.M.N.", "S.P.M.J."]
+          },
+          {
+            name: "Tunku Azizah Aminah Maimunah",
+            title: "Kebawah Duli Yang Maha Mulia Seri Paduka Baginda Raja Permaisuri Agong",
+            role: "Raja Permaisuri",
+            portrait: "Portrait Azizah",
+            bio: "Dikenali dengan usaha gigih Baginda dalam mempromosikan kraftangan tradisional dan seni kulinari Inderaloka di persada dunia.",
+            education: "Universiti Kebangsaan Inderaloka (Sastera)",
+            military: "Kolonel Yang Dipertua Kor Perkhidmatan DiRaja",
+            patronages: ["Persatuan Pandu Puteri", "Yayasan Kesuburan Inderaloka"],
+            duties: ["Penaung aktiviti kebajikan negara", "Mewakili negara dalam forum kemanusiaan"],
+            honours: ["D.K.", "D.M.N.", "S.S.A.P."]
+          }
+        ],
+        householdDirectoryTitle: "Direktori Isi Rumah DiRaja",
+        householdDirectory: [
+          { office: "Pejabat Setiausaha Sulit", head: "Dato' Sri Mohd Zakri", contact: "+603-2384 1100" },
+          { office: "Jabatan Protokol Istana", head: "Dato' Haji Abdullah", contact: "+603-2384 1200" },
+          { office: "Bahagian Agama", head: "Datuk Dr. Ahmad Azam", contact: "+603-2384 1300" }
+        ],
+        lineOfSuccessionTitle: "Turutan Takhta",
+        successionList: [
+          { position: "1", name: "Tuanku Ismail Idris", title: "Raja Muda Inderaloka" },
+          { position: "2", name: "Tengku Putera Azim", title: "Tengku Putera" },
+          { position: "3", name: "Tengku Putera Shah", title: "Tengku Aris Bendahara" }
+        ]
       },
       orders: {
         breadcrumbCurrent: "Darjah Kebesaran & Bintang",
@@ -629,6 +751,41 @@ export const translations = {
           "Menyelaraskan tindak balas kerajaan kepada krisis dan bencana nasional",
           "Melantik anggota Jemaah Menteri dengan perkenan Yang di-Pertuan Agong",
         ],
+        archiveTitle: "Arkib Perdana Menteri Inderaloka",
+        governanceTimelineTitle: "Garis Masa Pentadbiran",
+        searchPlaceholder: "Cari mengikut nama, tahun, atau pencapaian...",
+        biographyLabel: "Biografi & Kerjaya",
+        achievementsLabel: "Pencapaian Utama",
+        pmArchive: [
+          {
+            name: "Dato' Sri Haji Anwar Ibrahim",
+            years: "2022 – Kini",
+            party: "Pakatan Madani",
+            portrait: "Portrait Anwar",
+            signature: "Signature Anwar",
+            bio: "Perdana Menteri ke-10 yang menerajui kerajaan perpaduan. Pentadbiran Baginda memberi tumpuan kepada reformasi institusi, tadbir urus yang telus, dan keadilan sosial.",
+            achievements: ["Inisiatif Malaysia Madani", "Reformasi Sistem Subsidi", "Pengukuhan Ringgit"],
+            honours: ["S.S.A.P.", "S.S.M.T.", "D.G.S.M."],
+            milestones: [
+              { year: "2022", event: "Pelantikan sebagai Perdana Menteri Ke-10" },
+              { year: "2023", event: "Pelancaran Kerangka Ekonomi Madani" }
+            ]
+          },
+          {
+            name: "Dato' Sri Ismail Sabri",
+            years: "2021 – 2022",
+            party: "Barisan Nasional",
+            portrait: "Portrait Ismail",
+            signature: "Signature Ismail",
+            bio: "Menerajui negara semasa tempoh peralihan pemulihan ekonomi dan pembukaan semula sempadan negara pasca-pandemik.",
+            achievements: ["Konsep Keluarga Malaysia", "RUU Larangan Ahli Parlimen Bertukar Parti"],
+            honours: ["D.M.N.", "S.S.A.P.", "S.P.M.K."],
+            milestones: [
+              { year: "2021", event: "Pelantikan sebagai Perdana Menteri Ke-9" },
+              { year: "2022", event: "Pembukaan semula sempadan antarabangsa" }
+            ]
+          }
+        ]
       },
       cabinet: {
         breadcrumbCurrent: "Jemaah Menteri",
@@ -639,27 +796,29 @@ export const translations = {
         portfolioLabel: "Portfolio",
         sinceLabel: "Dilantik",
         partyLabel: "Parti",
+        ministerLabel: "Menteri",
+        deputyMinisterLabel: "Timbalan Menteri",
         members: [
-          { name: "YAB Dato' Sri Haji Anwar Ibrahim", portfolio: "Perdana Menteri / Kewangan", party: "PKR", since: "Nov 2022" },
-          { name: "YB Dato' Sri Haji Fadhlina binti Sidek", portfolio: "Pendidikan", party: "PKR", since: "Nov 2022" },
-          { name: "YB Dato' Sri Saifuddin Nasution bin Ismail", portfolio: "Dalam Negeri", party: "PKR", since: "Nov 2022" },
-          { name: "YB Dato' Sri Haji Mohamad bin Hj Hassan", portfolio: "Pertahanan", party: "UMNO", since: "Nov 2022" },
-          { name: "YB Dato' Sri Zambry bin Abdul Kadir", portfolio: "Luar Negeri", party: "UMNO", since: "Nov 2022" },
-          { name: "YB Dato' Sri Dr. Dzulkefly bin Ahmad", portfolio: "Kesihatan", party: "PKR", since: "Nov 2022" },
-          { name: "YB Dato' Seri Alexander Nanta Linggi", portfolio: "Pembangunan & Perumahan", party: "GPS", since: "Nov 2022" },
-          { name: "YB Nga Kor Ming", portfolio: "Perpaduan Nasional & Kebajikan Sosial", party: "DAP", since: "Nov 2022" },
-          { name: "YB Gobind Singh Deo", portfolio: "Digital & Komunikasi", party: "DAP", since: "Nov 2022" },
-          { name: "YB Hannah Yeoh", portfolio: "Belia & Sukan", party: "DAP", since: "Nov 2022" },
-          { name: "YB Dato' Seri Tiong King Sing", portfolio: "Pelancongan, Seni dan Budaya", party: "PBB", since: "Nov 2022" },
-          { name: "YB Dato' Sri Haji Takiyuddin bin Hassan", portfolio: "Sumber Manusia", party: "PAS", since: "Nov 2022" },
-          { name: "YB Anthony Loke Siew Fook", portfolio: "Pengangkutan", party: "DAP", since: "Nov 2022" },
-          { name: "YB Nik Nazmi bin Nik Ahmad", portfolio: "Sumber Asli, Alam Sekitar & Perubahan Iklim", party: "PKR", since: "Nov 2022" },
-          { name: "YB Tengku Zafrul bin Tengku Abdul Aziz", portfolio: "Pelaburan, Perdagangan & Industri", party: "UMNO", since: "Nov 2022" },
-          { name: "YB Dato' Sri Haji Mahdzir bin Khalid", portfolio: "Pertanian & Keselamatan Makanan", party: "UMNO", since: "Nov 2022" },
-          { name: "YB Tuan Ibrahim bin Tuan Man", portfolio: "Kerja Raya", party: "PAS", since: "Nov 2022" },
-          { name: "YB Dato' Seri Muhamad Sanusi bin Md Nor", portfolio: "Ekonomi", party: "PN", since: "Feb 2024" },
-          { name: "YB Khalid Abdul Samad", portfolio: "Wilayah Persekutuan", party: "Amanah", since: "Nov 2022" },
-          { name: "YB Akmal Nasrullah Mohd Nasir", portfolio: "Komunikasi", party: "UMNO", since: "Jan 2024" },
+          { name: "YAB Dato' Sri Haji Anwar Ibrahim", portfolio: "Perdana Menteri / Kewangan", party: "PKR", since: "Nov 2022", image: "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?q=80&w=400&auto=format&fit=crop", deputy: "YB Datuk Seri Ahmad Maslan", deputyImage: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=400&auto=format&fit=crop" },
+          { name: "YB Dato' Sri Haji Fadhlina binti Sidek", portfolio: "Pendidikan", party: "PKR", since: "Nov 2022", image: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?q=80&w=400&auto=format&fit=crop", deputy: "YB Lim Hui Ying", deputyImage: "https://images.unsplash.com/photo-1567532939604-b6c5b0ad2e01?q=80&w=400&auto=format&fit=crop" },
+          { name: "YB Dato' Sri Saifuddin Nasution bin Ismail", portfolio: "Dalam Negeri", party: "PKR", since: "Nov 2022", image: "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?q=80&w=400&auto=format&fit=crop", deputy: "YB Datuk Seri Dr. Shamsul Anuar Nasarah", deputyImage: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=400&auto=format&fit=crop" },
+          { name: "YB Dato' Sri Haji Mohamad bin Hj Hassan", portfolio: "Pertahanan", party: "UMNO", since: "Nov 2022", image: "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?q=80&w=400&auto=format&fit=crop", deputy: "YB Adly Zahari", deputyImage: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=400&auto=format&fit=crop" },
+          { name: "YB Dato' Sri Zambry bin Abdul Kadir", portfolio: "Luar Negeri", party: "UMNO", since: "Nov 2022", image: "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?q=80&w=400&auto=format&fit=crop", deputy: "YB Datuk Mohamad Alamin", deputyImage: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=400&auto=format&fit=crop" },
+          { name: "YB Dato' Sri Dr. Dzulkefly bin Ahmad", portfolio: "Kesihatan", party: "PKR", since: "Nov 2022", image: "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?q=80&w=400&auto=format&fit=crop", deputy: "YB Datuk Lukanisman Awang Sauni", deputyImage: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=400&auto=format&fit=crop" },
+          { name: "YB Dato' Seri Alexander Nanta Linggi", portfolio: "Pembangunan & Perumahan", party: "GPS", since: "Nov 2022", image: "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?q=80&w=400&auto=format&fit=crop", deputy: "YB Datuk Seri Huang Tiong Sii", deputyImage: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=400&auto=format&fit=crop" },
+          { name: "YB Nga Kor Ming", portfolio: "Perpaduan Nasional & Kebajikan Sosial", party: "DAP", since: "Nov 2022", image: "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?q=80&w=400&auto=format&fit=crop", deputy: "YB Saraswathy Kandasami", deputyImage: "https://images.unsplash.com/photo-1567532939604-b6c5b0ad2e01?q=80&w=400&auto=format&fit=crop" },
+          { name: "YB Gobind Singh Deo", portfolio: "Digital & Komunikasi", party: "DAP", since: "Nov 2022", image: "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?q=80&w=400&auto=format&fit=crop", deputy: "YB Datuk Ugak Anak Kumbong", deputyImage: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=400&auto=format&fit=crop" },
+          { name: "YB Hannah Yeoh", portfolio: "Belia & Sukan", party: "DAP", since: "Nov 2022", image: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?q=80&w=400&auto=format&fit=crop", deputy: "YB Adam Adli Abd Halim", deputyImage: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=400&auto=format&fit=crop" },
+          { name: "YB Dato' Seri Tiong King Sing", portfolio: "Pelancongan, Seni dan Budaya", party: "PBB", since: "Nov 2022", image: "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?q=80&w=400&auto=format&fit=crop", deputy: "YB Khairul Firdaus Akbar Khan", deputyImage: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=400&auto=format&fit=crop" },
+          { name: "YB Dato' Sri Haji Takiyuddin bin Hassan", portfolio: "Sumber Manusia", party: "PAS", since: "Nov 2022", image: "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?q=80&w=400&auto=format&fit=crop", deputy: "YB Datuk Mustapha Sakmud", deputyImage: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=400&auto=format&fit=crop" },
+          { name: "YB Anthony Loke Siew Fook", portfolio: "Pengangkutan", party: "DAP", since: "Nov 2022", image: "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?q=80&w=400&auto=format&fit=crop", deputy: "YB Datuk Hasbi Habibollah", deputyImage: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=400&auto=format&fit=crop" },
+          { name: "YB Nik Nazmi bin Nik Ahmad", portfolio: "Sumber Asli, Alam Sekitar & Perubahan Iklim", party: "PKR", since: "Nov 2022", image: "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?q=80&w=400&auto=format&fit=crop", deputy: "YB Datuk Sri Huang Tiong Sii", deputyImage: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=400&auto=format&fit=crop" },
+          { name: "YB Tengku Zafrul bin Tengku Abdul Aziz", portfolio: "Pelaburan, Perdagangan & Industri", party: "UMNO", since: "Nov 2022", image: "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?q=80&w=400&auto=format&fit=crop", deputy: "YB Liew Chin Tong", deputyImage: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=400&auto=format&fit=crop" },
+          { name: "YB Dato' Sri Haji Mahdzir bin Khalid", portfolio: "Pertanian & Keselamatan Makanan", party: "UMNO", since: "Nov 2022", image: "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?q=80&w=400&auto=format&fit=crop", deputy: "YB Datuk Arthur Joseph Kurup", deputyImage: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=400&auto=format&fit=crop" },
+          { name: "YB Tuan Ibrahim bin Tuan Man", portfolio: "Kerja Raya", party: "PAS", since: "Nov 2022", image: "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?q=80&w=400&auto=format&fit=crop", deputy: "YB Datuk Seri Ahmad Maslan", deputyImage: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=400&auto=format&fit=crop" },
+          { name: "YB Dato' Seri Muhamad Sanusi bin Md Nor", portfolio: "Ekonomi", party: "PN", since: "Feb 2024", image: "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?q=80&w=400&auto=format&fit=crop", deputy: "YB Datuk Hanifah Hajar Taib", deputyImage: "https://images.unsplash.com/photo-1567532939604-b6c5b0ad2e01?q=80&w=400&auto=format&fit=crop" },
+          { name: "YB Khalid Abdul Samad", portfolio: "Wilayah Persekutuan", party: "Amanah", since: "Nov 2022", image: "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?q=80&w=400&auto=format&fit=crop", deputy: "YB Datuk Seri Dr. Shamsul Anuar Nasarah", deputyImage: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=400&auto=format&fit=crop" },
+          { name: "YB Akmal Nasrullah Mohd Nasir", portfolio: "Komunikasi", party: "UMNO", since: "Jan 2024", image: "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?q=80&w=400&auto=format&fit=crop", deputy: "YB Teo Nie Ching", deputyImage: "https://images.unsplash.com/photo-1567532939604-b6c5b0ad2e01?q=80&w=400&auto=format&fit=crop" },
         ],
       },
       parties: {
@@ -989,6 +1148,11 @@ export const translations = {
       contact: "Contact",
       openMenu: "Open menu",
       closeMenu: "Close menu",
+      search: "Search",
+    },
+    search: {
+      placeholder: "Search site content...",
+      noResults: "No results found.",
     },
     footer: {
       directory: "Directory",
@@ -1022,9 +1186,18 @@ export const translations = {
       briefingsDesc: "Official press releases, policy updates, and public notices from the state departments.",
       readAllNews: "Read All News",
       latestNews: [
-        { date: "23 May 2026", title: "New Economic Policy Guidelines Published for Q3", dept: "Dept. of Finance" },
-        { date: "20 May 2026", title: "Infrastructure Renewal Project Breaks Ground in Capital", dept: "Dept. of Transport" },
-        { date: "15 May 2026", title: "Updated Travel Advisories Issued for International Citizens", dept: "Dept. of State" },
+        { date: "23 May 2026", title: "New Economic Policy Guidelines Published for Q3", dept: "Dept. of Finance", image: "https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?q=80&w=400&auto=format&fit=crop" },
+        { date: "20 May 2026", title: "Infrastructure Renewal Project Breaks Ground in Capital", dept: "Dept. of Transport", image: "https://images.unsplash.com/photo-1545143333-636a6619f707?q=80&w=400&auto=format&fit=crop" },
+        { date: "15 May 2026", title: "Updated Travel Advisories Issued for International Citizens", dept: "Dept. of State", image: "https://images.unsplash.com/photo-1524850011238-e3d235c7d4c9?q=80&w=400&auto=format&fit=crop" },
+      ],
+      statsLabel: "National Indicators",
+      statsTitle: "Key National Statistics",
+      stats: [
+        { label: "Population", value: "778,561", sub: "Ranked 161st globally" },
+        { label: "Total Area", value: "3,250.7 km²", sub: "Ranked 167th globally" },
+        { label: "GDP per Capita", value: "RI 45,230", sub: "+4.2% Annual Growth" },
+        { label: "Human Development Index", value: "0.825", sub: "Very High Development" },
+        { label: "Administrative Districts", value: "Six", sub: "Regional governance hubs" },
       ],
     },
     services: {
@@ -1045,6 +1218,8 @@ export const translations = {
         { id: "s7", category: "Transport", title: "Driver's Licenses", desc: "Renew your license or schedule a driving test." },
         { id: "s8", category: "Transport", title: "Vehicle Registration", desc: "Register a new vehicle or transfer ownership." },
         { id: "s9", category: "Education", title: "Student Loans", desc: "Apply for state-sponsored education financing." },
+        { id: "healthcare", category: "Healthcare", title: "Healthcare Institutions", desc: "Access information about government hospitals and clinics nationwide." },
+        { id: "education", category: "Education", title: "Education Institutions", desc: "Information about public universities and government schools." },
       ],
     },
     news: {
@@ -1057,11 +1232,11 @@ export const translations = {
       next: "Next",
       pageInfo: "Page 1 of 12",
       items: [
-        { id: "n1", date: "23 May 2026", category: "Economy", title: "New Economic Policy Guidelines Published for Q3", excerpt: "The Department of Finance has issued comprehensive guidelines detailing the economic restructuring program aimed at fostering sustainable growth." },
-        { id: "n2", date: "20 May 2026", category: "Infrastructure", title: "Infrastructure Renewal Project Breaks Ground in Capital", excerpt: "A major overhaul of the capital's public transit and road networks has officially begun, promising long-term efficiency improvements." },
-        { id: "n3", date: "15 May 2026", category: "Foreign Affairs", title: "Updated Travel Advisories Issued for International Citizens", excerpt: "The Department of State advises all citizens traveling abroad to review the newly updated safety protocols and visa requirements." },
-        { id: "n4", date: "10 May 2026", category: "Health", title: "National Health Initiative Reaches Milestone", excerpt: "Over 5 million citizens have now enrolled in the expanded healthcare coverage program launched earlier this year." },
-        { id: "n5", date: "02 May 2026", category: "Education", title: "Grants Announced for Higher Education Research", excerpt: "The Ministry of Education has allocated new funding aimed at supporting advanced research in science and technology." },
+        { id: "n1", date: "23 May 2026", category: "Economy", title: "New Economic Policy Guidelines Published for Q3", excerpt: "The Department of Finance has issued comprehensive guidelines detailing the economic restructuring program aimed at fostering sustainable growth.", image: "https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?q=80&w=800&auto=format&fit=crop" },
+        { id: "n2", date: "20 May 2026", category: "Infrastructure", title: "Infrastructure Renewal Project Breaks Ground in Capital", excerpt: "A major overhaul of the capital's public transit and road networks has officially begun, promising long-term efficiency improvements.", image: "https://images.unsplash.com/photo-1545143333-636a6619f707?q=80&w=800&auto=format&fit=crop" },
+        { id: "n3", date: "15 May 2026", category: "Foreign Affairs", title: "Updated Travel Advisories Issued for International Citizens", excerpt: "The Department of State advises all citizens traveling abroad to review the newly updated safety protocols and visa requirements.", image: "https://images.unsplash.com/photo-1524850011238-e3d235c7d4c9?q=80&w=800&auto=format&fit=crop" },
+        { id: "n4", date: "10 May 2026", category: "Health", title: "National Health Initiative Reaches Milestone", excerpt: "Over 5 million citizens have now enrolled in the expanded healthcare coverage program launched earlier this year.", image: "https://images.unsplash.com/photo-1505751172876-fa1923c5c528?q=80&w=800&auto=format&fit=crop" },
+        { id: "n5", date: "02 May 2026", category: "Education", title: "Grants Announced for Higher Education Research", excerpt: "The Ministry of Education has allocated new funding aimed at supporting advanced research in science and technology.", image: "https://images.unsplash.com/photo-1523050854058-8df90110c9f1?q=80&w=800&auto=format&fit=crop" },
       ],
     },
     about: {
@@ -1077,6 +1252,7 @@ export const translations = {
         { href: "/about/national-symbols", title: "National Symbols", desc: "The flag, coat of arms, flowers, animals, and official symbols of Inderaloka." },
         { href: "/about/administrative-division", title: "Administrative Division", desc: "The states and federal territories that form Inderaloka's administrative structure." },
         { href: "/about/currency", title: "Currency", desc: "The Ringgit Inderaloka — history, denominations, and monetary policy." },
+        { href: "/about/tourism", title: "Tourism", desc: "Explore the natural beauty, cultural heritage, and iconic landmarks of Inderaloka." },
       ],
       contentsLabel: "Contents",
       contents: { mission: "Mission Statement", structure: "Government Structure", leadership: "Leadership Directory" },
@@ -1185,15 +1361,29 @@ export const translations = {
       pageDesc: "Official symbols representing the identity, history, and noble values of the people of Inderaloka.",
       symbolsLabel: "Official Symbols",
       sinceLabel: "Designated",
+      anthemLabel: "National Anthem",
+      showLyricsLabel: "Show Lyrics",
+      hideLyricsLabel: "Hide Lyrics",
+      anthemLyrics: [
+        "Blessed Land, Ancestral Heritage,",
+        "Inderaloka a Sovereign State.",
+        "People United, One Heart and Soul,",
+        "Guarding Sovereignty, Building the Nation.",
+        "",
+        "Under the Umbrella of Our Sovereign King,",
+        "Justice Upheld, Peace Engraved.",
+        "Let Us Advance, Continuously Serving,",
+        "For the Homeland That We Love."
+      ],
       symbols: [
-        { title: "National Flag — Jalur Inderaloka", since: "1957", desc: "Consisting of 14 alternating red and white stripes representing the 13 states and federal territory. A crescent moon and a 14-pointed gold star on a dark blue background symbolise Islam, unity, and constitutional monarchy." },
-        { title: "Coat of Arms", since: "1965", desc: "A shield adorned with symbols of the ancient royal sultanates. Two Malayan tigers as supporters and the national motto 'Unity Strengthens' inscribed below in Jawi and Roman script." },
-        { title: "National Flower — Hibiscus", since: "1960", desc: "Hibiscus rosa-sinensis with five vivid red petals. Each petal symbolises one of the principles of the National Creed. This flower blooms throughout Inderaloka year-round." },
-        { title: "National Animal — Malayan Tiger", since: "1974", desc: "Panthera tigris jacksoni, a symbol of bravery, strength, and agility. Featured on the coat of arms as supporters, representing the spirit and resilience of the people of Inderaloka." },
-        { title: "National Bird — Rhinoceros Hornbill", since: "1974", desc: "Rhinoplax vigil, known for its unique golden beak and casque. Symbolises the majesty of Inderaloka's natural heritage and the preservation of tropical rainforest legacy." },
-        { title: "National Fruit — Durian", since: "2018", desc: "Durio zibethinus, known as the King of Fruits. Symbolises Inderaloka's tropical abundance, the uniqueness of local culture, and the people's pride in the nation's natural produce." },
-        { title: "National Language — Malay", since: "1957", desc: "The Malay language is the official and national language of Inderaloka. It is used in all official matters, public education, and government administration throughout the country." },
-        { title: "National Anthem — Indera Mulia", since: "1957", desc: "The national anthem of Inderaloka, sung at all official state occasions. Its lyrics praise the nation's glory and offer prayers for the safety, prosperity, and well-being of the people." },
+        { id: "flag", title: "National Flag — Jalur Inderaloka", since: "1957", desc: "Consisting of 14 alternating red and white stripes representing the 13 states and federal territory. A crescent moon and a 14-pointed gold star on a dark blue background symbolise Islam, unity, and constitutional monarchy." },
+        { id: "coa", title: "Coat of Arms", since: "1965", desc: "A shield adorned with symbols of the ancient royal sultanates. Two Malayan tigers as supporters and the national motto 'Unity Strengthens' inscribed below in Jawi and Roman script." },
+        { id: "flower", title: "National Flower — Hibiscus", since: "1960", desc: "Hibiscus rosa-sinensis with five vivid red petals. Each petal symbolises one of the principles of the National Creed. This flower blooms throughout Inderaloka year-round." },
+        { id: "animal", title: "National Animal — Malayan Tiger", since: "1974", desc: "Panthera tigris jacksoni, a symbol of bravery, strength, and agility. Featured on the coat of arms as supporters, representing the spirit and resilience of the people of Inderaloka." },
+        { id: "bird", title: "National Bird — Rhinoceros Hornbill", since: "1974", desc: "Rhinoplax vigil, known for its unique golden beak and casque. Symbolises the majesty of Inderaloka's natural heritage and the preservation of tropical rainforest legacy." },
+        { id: "fruit", title: "National Fruit — Durian", since: "2018", desc: "Durio zibethinus, known as the King of Fruits. Symbolises Inderaloka's tropical abundance, the uniqueness of local culture, and the people's pride in the nation's natural produce." },
+        { id: "language", title: "National Language — Malay", since: "1957", desc: "The Malay language is the official and national language of Inderaloka. It is used in all official matters, public education, and government administration throughout the country." },
+        { id: "anthem", title: "National Anthem — Indera Mulia", since: "1957", desc: "The national anthem of Inderaloka, sung at all official state occasions. Its lyrics praise the nation's glory and offer prayers for the safety, prosperity, and well-being of the people." },
       ],
     },
     adminDivision: {
@@ -1274,6 +1464,25 @@ export const translations = {
         { year: "2024", event: "Ringgit strengthened to RI 4.20 against 1 USD amid robust economic growth." },
       ],
     },
+    tourism: {
+      breadcrumbHome: "Home",
+      breadcrumbAbout: "About",
+      breadcrumbCurrent: "Tourism",
+      pageTitle: "Tourism in Inderaloka",
+      pageDesc: "Experience the harmonious blend of modernity and traditional heritage in the jewel of Southeast Asia.",
+      sections: {
+        attractions: "Key Attractions",
+        identity: "National Identity",
+      },
+      cards: [
+        { title: "Iconic Landmarks", desc: "From the soaring Indera Tower to historic bridges connecting the past and future.", image: "https://images.unsplash.com/photo-1596422846543-75c6fc18a593?q=80&w=800&auto=format&fit=crop" },
+        { title: "Natural Wonders", desc: "Untouched tropical rainforests, pristine white beaches, and breathtaking biodiversity.", image: "https://images.unsplash.com/photo-1506929197327-0bb074513797?q=80&w=800&auto=format&fit=crop" },
+        { title: "Cultural Heritage", desc: "Witness mesmerizing traditional performances, cultural dances, and crafts passed down through generations.", image: "https://images.unsplash.com/photo-1552465011-b4e21bf6e79a?q=80&w=800&auto=format&fit=crop" },
+        { title: "Culinary Paradise", desc: "Enjoy the delicious Nasi Lemak Indera, Satay, and a diverse range of mouth-watering street food.", image: "https://images.unsplash.com/photo-1562607349-590ca2f99fc3?q=80&w=800&auto=format&fit=crop" },
+        { title: "Traditional Attire", desc: "The elegance of Baju Kurung and Baju Melayu symbolizing the identity and grace of Inderaloka's people.", image: "https://images.unsplash.com/photo-1621303837174-89787a7d4729?q=80&w=800&auto=format&fit=crop" },
+        { title: "Celebrations & Festivals", desc: "A vibrant array of festive celebrations, reflecting the harmony and unity of the nation.", image: "https://images.unsplash.com/photo-1533282960533-51328aa49826?q=80&w=800&auto=format&fit=crop" },
+      ],
+    },
 
     // Royal Institution
     royal: {
@@ -1322,6 +1531,40 @@ export const translations = {
           "Conferring honours and medals on the Royal Birthday",
           "Granting pardons and reprieve from sentences",
         ],
+        timelineTitle: "Historical Timeline of Yang di-Pertuan Agong",
+        biographyLabel: "Biography",
+        achievementsLabel: "State Achievements",
+        consortLabel: "Queen Consort",
+        reignLabel: "Reign Period",
+        standardLabel: "Royal Standard",
+        formerMonarchs: [
+          {
+            order: "XV",
+            name: "Tuanku Muhammad Al-Sultan",
+            reign: "2019 – 2024",
+            portrait: "Portrait XV",
+            standard: "Royal Standard XV",
+            bio: "His Majesty's reign was marked by political stability and post-pandemic economic recovery. He was highly active in promoting inter-ethnic harmony and national integration.",
+            achievements: ["National Economic Recovery Plan", "Digital Constitutional Empowerment"],
+            consort: "Sultanah Nurul Ain",
+            heir: "Tengku Hassanal",
+            events: ["World Expo 2020", "65th National Day Celebration"],
+            honours: ["D.K.", "D.M.N.", "S.M.N.", "S.S.M.P."]
+          },
+          {
+            order: "XIV",
+            name: "Tuanku Abdul Rahman II",
+            reign: "2014 – 2019",
+            portrait: "Portrait XIV",
+            standard: "Royal Standard XIV",
+            bio: "A scholar and patron of the arts, His Majesty led the international transformation of Inderaloka's cultural presence.",
+            achievements: ["Establishment of the National Heritage Archive", "Global Education Initiative"],
+            consort: "Sultanah Haminah",
+            heir: "Tengku Ahmad",
+            events: ["Visit Inderaloka Year 2014", "ASEAN Summit 2017"],
+            honours: ["D.K.", "D.K.M.", "D.M.N.", "P.S.M."]
+          }
+        ],
       },
       councilOfRegency: {
         breadcrumbCurrent: "Council of Regency",
@@ -1356,6 +1599,44 @@ export const translations = {
           { role: "Royal Prince", name: "Tengku Putera Azim", title: "Royal Prince", desc: "Serving as a senior officer in the Armed Forces of Inderaloka." },
           { role: "Queen Mother", name: "Tunku Embong Fatimah", title: "Queen Mother", desc: "Respected Queen Mother, actively engaged in charitable work and women's development." },
         ],
+        detailedMembers: [
+          {
+            name: "Tuanku Ibrahim Al-Amin",
+            title: "His Royal Highness Seri Paduka Baginda Yang di-Pertuan Agong XVI",
+            role: "Supreme Head of State",
+            portrait: "Portrait Ibrahim",
+            bio: "Installed in 2024, Tuanku Ibrahim is a symbol of unity and sovereignty. He has an extensive military background and education in political economy from the United Kingdom.",
+            education: "Royal Military Academy Sandhurst, UK; University of Oxford (PPE)",
+            military: "Field Marshal of the Armed Forces of Inderaloka",
+            patronages: ["Inderaloka Welfare Foundation", "Royal Arts Council"],
+            duties: ["Opening Parliament sessions", "Head of Islamic Religion", "Supreme Commander of the Armed Forces"],
+            honours: ["D.K.", "D.M.N.", "S.M.N.", "S.P.M.J."]
+          },
+          {
+            name: "Tunku Azizah Aminah Maimunah",
+            title: "Her Royal Highness Seri Paduka Baginda Raja Permaisuri Agong",
+            role: "Queen Consort",
+            portrait: "Portrait Azizah",
+            bio: "Known for Her tireless efforts in promoting traditional handicrafts and Inderaloka's culinary arts on the global stage.",
+            education: "National University of Inderaloka (Arts)",
+            military: "Colonel-in-Chief of the Royal Service Corps",
+            patronages: ["Girl Guides Association", "Inderaloka Fertility Foundation"],
+            duties: ["Patron of national welfare activities", "Representing the nation in humanitarian forums"],
+            honours: ["D.K.", "D.M.N.", "S.S.A.P."]
+          }
+        ],
+        householdDirectoryTitle: "Royal Household Directory",
+        householdDirectory: [
+          { office: "Office of the Private Secretary", head: "Dato' Sri Mohd Zakri", contact: "+603-2384 1100" },
+          { office: "Palace Protocol Department", head: "Dato' Haji Abdullah", contact: "+603-2384 1200" },
+          { office: "Religious Division", head: "Datuk Dr. Ahmad Azam", contact: "+603-2384 1300" }
+        ],
+        lineOfSuccessionTitle: "Line of Succession",
+        successionList: [
+          { position: "1", name: "Tuanku Ismail Idris", title: "Crown Prince of Inderaloka" },
+          { position: "2", name: "Tengku Putera Azim", title: "Royal Prince" },
+          { position: "3", name: "Tengku Putera Shah", title: "Tengku Aris Bendahara" }
+        ]
       },
       orders: {
         breadcrumbCurrent: "Orders & Decorations",
@@ -1601,6 +1882,41 @@ export const translations = {
           "Coordinating the government's response to national crises and disasters",
           "Appointing Cabinet members with the consent of the Yang di-Pertuan Agong",
         ],
+        archiveTitle: "Inderaloka Prime Ministers Archive",
+        governanceTimelineTitle: "Governance Timeline",
+        searchPlaceholder: "Search by name, years, or achievements...",
+        biographyLabel: "Biography & Career",
+        achievementsLabel: "Key Policy Achievements",
+        pmArchive: [
+          {
+            name: "Dato' Sri Haji Anwar Ibrahim",
+            years: "2022 – Present",
+            party: "Pakatan Madani",
+            portrait: "Portrait Anwar",
+            signature: "Signature Anwar",
+            bio: "The 10th Prime Minister leading a unity government. His administration focuses on institutional reform, transparent governance, and social justice.",
+            achievements: ["Malaysia Madani Initiative", "Subsidy System Reform", "Ringgit Strengthening"],
+            honours: ["S.S.A.P.", "S.S.M.T.", "D.G.S.M."],
+            milestones: [
+              { year: "2022", event: "Appointment as 10th Prime Minister" },
+              { year: "2023", event: "Launch of the Madani Economy Framework" }
+            ]
+          },
+          {
+            name: "Dato' Sri Ismail Sabri",
+            years: "2021 – 2022",
+            party: "Barisan Nasional",
+            portrait: "Portrait Ismail",
+            signature: "Signature Ismail",
+            bio: "Led the nation during the transition period of economic recovery and post-pandemic border reopening.",
+            achievements: ["Keluarga Malaysia Concept", "Anti-Party Hopping Bill"],
+            honours: ["D.M.N.", "S.S.A.P.", "S.P.M.K."],
+            milestones: [
+              { year: "2021", event: "Appointment as 9th Prime Minister" },
+              { year: "2022", event: "International border reopening" }
+            ]
+          }
+        ]
       },
       cabinet: {
         breadcrumbCurrent: "Cabinet",
@@ -1611,27 +1927,29 @@ export const translations = {
         portfolioLabel: "Portfolio",
         sinceLabel: "Appointed",
         partyLabel: "Party",
+        ministerLabel: "Minister",
+        deputyMinisterLabel: "Deputy Minister",
         members: [
-          { name: "YAB Dato' Sri Haji Anwar Ibrahim", portfolio: "Prime Minister / Finance", party: "PKR", since: "Nov 2022" },
-          { name: "YB Dato' Sri Haji Fadhlina binti Sidek", portfolio: "Education", party: "PKR", since: "Nov 2022" },
-          { name: "YB Dato' Sri Saifuddin Nasution bin Ismail", portfolio: "Home Affairs", party: "PKR", since: "Nov 2022" },
-          { name: "YB Dato' Sri Haji Mohamad bin Hj Hassan", portfolio: "Defence", party: "UMNO", since: "Nov 2022" },
-          { name: "YB Dato' Sri Zambry bin Abdul Kadir", portfolio: "Foreign Affairs", party: "UMNO", since: "Nov 2022" },
-          { name: "YB Dato' Sri Dr. Dzulkefly bin Ahmad", portfolio: "Health", party: "PKR", since: "Nov 2022" },
-          { name: "YB Dato' Seri Alexander Nanta Linggi", portfolio: "Development & Housing", party: "GPS", since: "Nov 2022" },
-          { name: "YB Nga Kor Ming", portfolio: "National Unity & Social Welfare", party: "DAP", since: "Nov 2022" },
-          { name: "YB Gobind Singh Deo", portfolio: "Digital & Communications", party: "DAP", since: "Nov 2022" },
-          { name: "YB Hannah Yeoh", portfolio: "Youth & Sports", party: "DAP", since: "Nov 2022" },
-          { name: "YB Dato' Seri Tiong King Sing", portfolio: "Tourism, Arts and Culture", party: "PBB", since: "Nov 2022" },
-          { name: "YB Dato' Sri Haji Takiyuddin bin Hassan", portfolio: "Human Resources", party: "PAS", since: "Nov 2022" },
-          { name: "YB Anthony Loke Siew Fook", portfolio: "Transport", party: "DAP", since: "Nov 2022" },
-          { name: "YB Nik Nazmi bin Nik Ahmad", portfolio: "Natural Resources, Environment & Climate Change", party: "PKR", since: "Nov 2022" },
-          { name: "YB Tengku Zafrul bin Tengku Abdul Aziz", portfolio: "Investment, Trade & Industry", party: "UMNO", since: "Nov 2022" },
-          { name: "YB Dato' Sri Haji Mahdzir bin Khalid", portfolio: "Agriculture & Food Security", party: "UMNO", since: "Nov 2022" },
-          { name: "YB Tuan Ibrahim bin Tuan Man", portfolio: "Public Works", party: "PAS", since: "Nov 2022" },
-          { name: "YB Dato' Seri Muhamad Sanusi bin Md Nor", portfolio: "Economy", party: "PN", since: "Feb 2024" },
-          { name: "YB Khalid Abdul Samad", portfolio: "Federal Territories", party: "Amanah", since: "Nov 2022" },
-          { name: "YB Akmal Nasrullah Mohd Nasir", portfolio: "Communications", party: "UMNO", since: "Jan 2024" },
+          { name: "YAB Dato' Sri Haji Anwar Ibrahim", portfolio: "Prime Minister / Finance", party: "PKR", since: "Nov 2022", image: "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?q=80&w=400&auto=format&fit=crop", deputy: "YB Datuk Seri Ahmad Maslan", deputyImage: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=400&auto=format&fit=crop" },
+          { name: "YB Dato' Sri Haji Fadhlina binti Sidek", portfolio: "Education", party: "PKR", since: "Nov 2022", image: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?q=80&w=400&auto=format&fit=crop", deputy: "YB Lim Hui Ying", deputyImage: "https://images.unsplash.com/photo-1567532939604-b6c5b0ad2e01?q=80&w=400&auto=format&fit=crop" },
+          { name: "YB Dato' Sri Saifuddin Nasution bin Ismail", portfolio: "Home Affairs", party: "PKR", since: "Nov 2022", image: "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?q=80&w=400&auto=format&fit=crop", deputy: "YB Datuk Seri Dr. Shamsul Anuar Nasarah", deputyImage: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=400&auto=format&fit=crop" },
+          { name: "YB Dato' Sri Haji Mohamad bin Hj Hassan", portfolio: "Defence", party: "UMNO", since: "Nov 2022", image: "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?q=80&w=400&auto=format&fit=crop", deputy: "YB Adly Zahari", deputyImage: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=400&auto=format&fit=crop" },
+          { name: "YB Dato' Sri Zambry bin Abdul Kadir", portfolio: "Foreign Affairs", party: "UMNO", since: "Nov 2022", image: "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?q=80&w=400&auto=format&fit=crop", deputy: "YB Datuk Mohamad Alamin", deputyImage: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=400&auto=format&fit=crop" },
+          { name: "YB Dato' Sri Dr. Dzulkefly bin Ahmad", portfolio: "Health", party: "PKR", since: "Nov 2022", image: "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?q=80&w=400&auto=format&fit=crop", deputy: "YB Datuk Lukanisman Awang Sauni", deputyImage: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=400&auto=format&fit=crop" },
+          { name: "YB Dato' Seri Alexander Nanta Linggi", portfolio: "Development & Housing", party: "GPS", since: "Nov 2022", image: "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?q=80&w=400&auto=format&fit=crop", deputy: "YB Datuk Seri Huang Tiong Sii", deputyImage: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=400&auto=format&fit=crop" },
+          { name: "YB Nga Kor Ming", portfolio: "National Unity & Social Welfare", party: "DAP", since: "Nov 2022", image: "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?q=80&w=400&auto=format&fit=crop", deputy: "YB Saraswathy Kandasami", deputyImage: "https://images.unsplash.com/photo-1567532939604-b6c5b0ad2e01?q=80&w=400&auto=format&fit=crop" },
+          { name: "YB Gobind Singh Deo", portfolio: "Digital & Communications", party: "DAP", since: "Nov 2022", image: "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?q=80&w=400&auto=format&fit=crop", deputy: "YB Datuk Ugak Anak Kumbong", deputyImage: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=400&auto=format&fit=crop" },
+          { name: "YB Hannah Yeoh", portfolio: "Youth & Sports", party: "DAP", since: "Nov 2022", image: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?q=80&w=400&auto=format&fit=crop", deputy: "YB Adam Adli Abd Halim", deputyImage: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=400&auto=format&fit=crop" },
+          { name: "YB Dato' Seri Tiong King Sing", portfolio: "Tourism, Arts and Culture", party: "PBB", since: "Nov 2022", image: "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?q=80&w=400&auto=format&fit=crop", deputy: "YB Khairul Firdaus Akbar Khan", deputyImage: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=400&auto=format&fit=crop" },
+          { name: "YB Dato' Sri Haji Takiyuddin bin Hassan", portfolio: "Human Resources", party: "PAS", since: "Nov 2022", image: "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?q=80&w=400&auto=format&fit=crop", deputy: "YB Datuk Mustapha Sakmud", deputyImage: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=400&auto=format&fit=crop" },
+          { name: "YB Anthony Loke Siew Fook", portfolio: "Transport", party: "DAP", since: "Nov 2022", image: "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?q=80&w=400&auto=format&fit=crop", deputy: "YB Datuk Hasbi Habibollah", deputyImage: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=400&auto=format&fit=crop" },
+          { name: "YB Nik Nazmi bin Nik Ahmad", portfolio: "Natural Resources, Environment & Climate Change", party: "PKR", since: "Nov 2022", image: "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?q=80&w=400&auto=format&fit=crop", deputy: "YB Datuk Sri Huang Tiong Sii", deputyImage: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=400&auto=format&fit=crop" },
+          { name: "YB Tengku Zafrul bin Tengku Abdul Aziz", portfolio: "Investment, Trade & Industry", party: "UMNO", since: "Nov 2022", image: "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?q=80&w=400&auto=format&fit=crop", deputy: "YB Liew Chin Tong", deputyImage: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=400&auto=format&fit=crop" },
+          { name: "YB Dato' Sri Haji Mahdzir bin Khalid", portfolio: "Agriculture & Food Security", party: "UMNO", since: "Nov 2022", image: "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?q=80&w=400&auto=format&fit=crop", deputy: "YB Datuk Arthur Joseph Kurup", deputyImage: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=400&auto=format&fit=crop" },
+          { name: "YB Tuan Ibrahim bin Tuan Man", portfolio: "Public Works", party: "PAS", since: "Nov 2022", image: "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?q=80&w=400&auto=format&fit=crop", deputy: "YB Datuk Seri Ahmad Maslan", deputyImage: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=400&auto=format&fit=crop" },
+          { name: "YB Dato' Seri Muhamad Sanusi bin Md Nor", portfolio: "Economy", party: "PN", since: "Feb 2024", image: "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?q=80&w=400&auto=format&fit=crop", deputy: "YB Datuk Hanifah Hajar Taib", deputyImage: "https://images.unsplash.com/photo-1567532939604-b6c5b0ad2e01?q=80&w=400&auto=format&fit=crop" },
+          { name: "YB Khalid Abdul Samad", portfolio: "Federal Territories", party: "Amanah", since: "Nov 2022", image: "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?q=80&w=400&auto=format&fit=crop", deputy: "YB Datuk Seri Dr. Shamsul Anuar Nasarah", deputyImage: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=400&auto=format&fit=crop" },
+          { name: "YB Akmal Nasrullah Mohd Nasir", portfolio: "Communications", party: "UMNO", since: "Jan 2024", image: "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?q=80&w=400&auto=format&fit=crop", deputy: "YB Teo Nie Ching", deputyImage: "https://images.unsplash.com/photo-1567532939604-b6c5b0ad2e01?q=80&w=400&auto=format&fit=crop" },
         ],
       },
       parties: {
