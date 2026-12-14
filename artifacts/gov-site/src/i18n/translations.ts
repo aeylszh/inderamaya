@@ -87,6 +87,8 @@ export const translations = {
         { id: "s7", category: "Pengangkutan", title: "Lesen Memandu", desc: "Perbaharui lesen anda atau jadualkan ujian memandu." },
         { id: "s8", category: "Pengangkutan", title: "Pendaftaran Kenderaan", desc: "Daftarkan kenderaan baharu atau pindahkan pemilikan." },
         { id: "s9", category: "Pendidikan", title: "Pinjaman Pelajar", desc: "Mohon pembiayaan pendidikan yang ditaja oleh negara." },
+        { id: "healthcare", category: "Penjagaan Kesihatan", title: "Institusi Penjagaan Kesihatan", desc: "Akses maklumat mengenai hospital dan klinik kerajaan di seluruh negara." },
+        { id: "education", category: "Pendidikan", title: "Institusi Pendidikan", desc: "Maklumat mengenai universiti awam dan sekolah-sekolah kerajaan." },
       ],
     },
     news: {
@@ -228,15 +230,29 @@ export const translations = {
       pageDesc: "Simbol-simbol rasmi yang melambangkan identiti, sejarah, dan nilai-nilai luhur rakyat Inderaloka.",
       symbolsLabel: "Simbol-Simbol Rasmi",
       sinceLabel: "Ditetapkan",
+      anthemLabel: "Lagu Kebangsaan",
+      showLyricsLabel: "Tunjukkan Lirik",
+      hideLyricsLabel: "Sembunyikan Lirik",
+      anthemLyrics: [
+        "Nusa Bertuah, Tanah Pusaka,",
+        "Inderaloka Negara Merdeka.",
+        "Rakyat Bersatu, Sehati Sejiwa,",
+        "Menjaga Kedaulatan, Membina Bangsa.",
+        "",
+        "Di Bawah Payung Raja Berdaulat,",
+        "Keadilan Ditegak, Keamanan Terpahat.",
+        "Majulah Kita, Terus Berbakti,",
+        "Demi Pertiwi Yang Kita Cintai."
+      ],
       symbols: [
-        { title: "Bendera Negara — Jalur Inderaloka", since: "1957", desc: "Terdiri daripada 14 jalur merah dan putih bersilang mewakili 13 negeri dan wilayah persekutuan. Bulan sabit dan bintang 14 mata berwarna kuning keemasan di atas latar biru tua melambangkan Islam, perpaduan, dan raja berperlembagaan." },
-        { title: "Jata Negara", since: "1965", desc: "Perisai yang dihiasi simbol-simbol kerajaan kesultanan lama. Dua harimau Malaya sebagai penyokong, dan motto kebangsaan 'Bersekutu Bertambah Mutu' tertera di bawah dalam tulisan Jawi dan Rumi." },
-        { title: "Bunga Kebangsaan — Bunga Raya", since: "1960", desc: "Hibiscus rosa-sinensis dengan lima kelopak merah cerah. Setiap kelopak melambangkan satu rukun dalam Rukun Negara. Bunga ini tumbuh subur di seluruh Inderaloka sepanjang tahun." },
-        { title: "Haiwan Kebangsaan — Harimau Malaya", since: "1974", desc: "Panthera tigris jacksoni, simbol keberanian, kekuatan, dan ketangkasan. Terpampang pada jata negara sebagai penyokong, mewakili semangat dan ketabahan rakyat Inderaloka." },
-        { title: "Burung Kebangsaan — Enggang Gading", since: "1974", desc: "Rhinoplax vigil, dikenali dengan paruh dan topi keemasan yang unik. Melambangkan keagungan alam semula jadi Inderaloka dan kelestarian warisan hutan hujan tropika." },
-        { title: "Buah Kebangsaan — Durian", since: "2018", desc: "Durio zibethinus, dikenali sebagai Raja Buah-Buahan. Melambangkan kekayaan tropika Inderaloka, keunikan budaya tempatan, dan kebanggaan rakyat terhadap hasil bumi negara." },
-        { title: "Bahasa Kebangsaan — Bahasa Melayu", since: "1957", desc: "Bahasa Melayu adalah bahasa rasmi dan bahasa kebangsaan Inderaloka. Ia digunakan dalam semua urusan rasmi, pendidikan awam, dan pentadbiran kerajaan di seluruh negara." },
-        { title: "Lagu Kebangsaan — Indera Mulia", since: "1957", desc: "Lagu kebangsaan Inderaloka yang dinyanyikan pada semua majlis rasmi negara. Liriknya memuji keagungan negara dan mendoakan keselamatan, kemakmuran, serta kesejahteraan rakyat." },
+        { id: "flag", title: "Bendera Negara — Jalur Inderaloka", since: "1957", desc: "Terdiri daripada 14 jalur merah dan putih bersilang mewakili 13 negeri dan wilayah persekutuan. Bulan sabit dan bintang 14 mata berwarna kuning keemasan di atas latar biru tua melambangkan Islam, perpaduan, dan raja berperlembagaan." },
+        { id: "coa", title: "Jata Negara", since: "1965", desc: "Perisai yang dihiasi simbol-simbol kerajaan kesultanan lama. Dua harimau Malaya sebagai penyokong, dan motto kebangsaan 'Bersekutu Bertambah Mutu' tertera di bawah dalam tulisan Jawi dan Rumi." },
+        { id: "flower", title: "Bunga Kebangsaan — Bunga Raya", since: "1960", desc: "Hibiscus rosa-sinensis dengan lima kelopak merah cerah. Setiap kelopak melambangkan satu rukun dalam Rukun Negara. Bunga ini tumbuh subur di seluruh Inderaloka sepanjang tahun." },
+        { id: "animal", title: "Haiwan Kebangsaan — Harimau Malaya", since: "1974", desc: "Panthera tigris jacksoni, simbol keberanian, kekuatan, dan ketangkasan. Terpampang pada jata negara sebagai penyokong, mewakili semangat dan ketabahan rakyat Inderaloka." },
+        { id: "bird", title: "Burung Kebangsaan — Enggang Gading", since: "1974", desc: "Rhinoplax vigil, dikenali dengan paruh dan topi keemasan yang unik. Melambangkan keagungan alam semula jadi Inderaloka dan kelestarian warisan hutan hujan tropika." },
+        { id: "fruit", title: "Buah Kebangsaan — Durian", since: "2018", desc: "Durio zibethinus, dikenali sebagai Raja Buah-Buahan. Melambangkan kekayaan tropika Inderaloka, keunikan budaya tempatan, dan kebanggaan rakyat terhadap hasil bumi negara." },
+        { id: "language", title: "Bahasa Kebangsaan — Bahasa Melayu", since: "1957", desc: "Bahasa Melayu adalah bahasa rasmi dan bahasa kebangsaan Inderaloka. Ia digunakan dalam semua urusan rasmi, pendidikan awam, dan pentadbiran kerajaan di seluruh negara." },
+        { id: "anthem", title: "Lagu Kebangsaan — Indera Mulia", since: "1957", desc: "Lagu kebangsaan Inderaloka yang dinyanyikan pada semua majlis rasmi negara. Liriknya memuji keagungan negara dan mendoakan keselamatan, kemakmuran, serta kesejahteraan rakyat." },
       ],
     },
     adminDivision: {
@@ -384,6 +400,40 @@ export const translations = {
           "Menganugerahkan darjah kebesaran dan pingat pada Hari Keputeraan",
           "Memberi pengampunan dan menangguhkan hukuman",
         ],
+        timelineTitle: "Garis Masa Sejarah Yang di-Pertuan Agong",
+        biographyLabel: "Biografi",
+        achievementsLabel: "Pencapaian Negeri",
+        consortLabel: "Raja Permaisuri",
+        reignLabel: "Tempoh Pemerintahan",
+        standardLabel: "Panji DiRaja",
+        formerMonarchs: [
+          {
+            order: "XV",
+            name: "Tuanku Muhammad Al-Sultan",
+            reign: "2019 – 2024",
+            portrait: "Portrait XV",
+            standard: "Panji Diraja XV",
+            bio: "Pemerintahan Baginda ditandai dengan kestabilan politik dan pemulihan ekonomi pasca-pandemik. Baginda sangat aktif dalam mempromosikan keharmonian antara kaum dan integrasi nasional.",
+            achievements: ["Pelan Pemulihan Ekonomi Nasional", "Pemerkasaan Perlembagaan Digital"],
+            consort: "Sultanah Nurul Ain",
+            heir: "Tengku Hassanal",
+            events: ["Ekspo Dunia 2020", "Sambutan Hari Kebangsaan Ke-65"],
+            honours: ["D.K.", "D.M.N.", "S.M.N.", "S.S.M.P."]
+          },
+          {
+            order: "XIV",
+            name: "Tuanku Abdul Rahman II",
+            reign: "2014 – 2019",
+            portrait: "Portrait XIV",
+            standard: "Panji Diraja XIV",
+            bio: "Seorang cendekiawan dan penaung seni, Baginda menerajui transformasi kebudayaan Inderaloka di peringkat antarabangsa.",
+            achievements: ["Penubuhan Arkib Warisan Negara", "Inisiatif Pendidikan Global"],
+            consort: "Sultanah Haminah",
+            heir: "Tengku Ahmad",
+            events: ["Tahun Melawat Inderaloka 2014", "Persidangan Kemuncak ASEAN 2017"],
+            honours: ["D.K.", "D.K.M.", "D.M.N.", "P.S.M."]
+          }
+        ],
       },
       councilOfRegency: {
         breadcrumbCurrent: "Majlis Pemangku Raja",
@@ -418,6 +468,44 @@ export const translations = {
           { role: "Tengku Putera", name: "Tengku Putera Azim", title: "Tengku Putera", desc: "Berkhidmat sebagai pegawai kanan dalam Angkatan Tentera Inderaloka." },
           { role: "Raja Ibu Suri", name: "Tunku Embong Fatimah", title: "Raja Ibu Suri", desc: "Ibu suri yang dihormati, aktif dalam kerja-kerja amal dan pembangunan wanita." },
         ],
+        detailedMembers: [
+          {
+            name: "Tuanku Ibrahim Al-Amin",
+            title: "Duli Yang Maha Mulia Seri Paduka Baginda Yang di-Pertuan Agong XVI",
+            role: "Ketua Utama Negara",
+            portrait: "Portrait Ibrahim",
+            bio: "Ditabalkan pada 2024, Tuanku Ibrahim merupakan simbol perpaduan dan kedaulatan. Baginda mempunyai latar belakang ketenteraan yang luas dan pendidikan dalam bidang ekonomi politik dari United Kingdom.",
+            education: "Royal Military Academy Sandhurst, UK; University of Oxford (PPE)",
+            military: "Fil Marsyal Angkatan Tentera Inderaloka",
+            patronages: ["Yayasan Kebajikan Inderaloka", "Majlis Kesenian DiRaja"],
+            duties: ["Membuka sidang Parlimen", "Ketua Agama Islam", "Pemerintah Tertinggi Angkatan Tentera"],
+            honours: ["D.K.", "D.M.N.", "S.M.N.", "S.P.M.J."]
+          },
+          {
+            name: "Tunku Azizah Aminah Maimunah",
+            title: "Kebawah Duli Yang Maha Mulia Seri Paduka Baginda Raja Permaisuri Agong",
+            role: "Raja Permaisuri",
+            portrait: "Portrait Azizah",
+            bio: "Dikenali dengan usaha gigih Baginda dalam mempromosikan kraftangan tradisional dan seni kulinari Inderaloka di persada dunia.",
+            education: "Universiti Kebangsaan Inderaloka (Sastera)",
+            military: "Kolonel Yang Dipertua Kor Perkhidmatan DiRaja",
+            patronages: ["Persatuan Pandu Puteri", "Yayasan Kesuburan Inderaloka"],
+            duties: ["Penaung aktiviti kebajikan negara", "Mewakili negara dalam forum kemanusiaan"],
+            honours: ["D.K.", "D.M.N.", "S.S.A.P."]
+          }
+        ],
+        householdDirectoryTitle: "Direktori Isi Rumah DiRaja",
+        householdDirectory: [
+          { office: "Pejabat Setiausaha Sulit", head: "Dato' Sri Mohd Zakri", contact: "+603-2384 1100" },
+          { office: "Jabatan Protokol Istana", head: "Dato' Haji Abdullah", contact: "+603-2384 1200" },
+          { office: "Bahagian Agama", head: "Datuk Dr. Ahmad Azam", contact: "+603-2384 1300" }
+        ],
+        lineOfSuccessionTitle: "Turutan Takhta",
+        successionList: [
+          { position: "1", name: "Tuanku Ismail Idris", title: "Raja Muda Inderaloka" },
+          { position: "2", name: "Tengku Putera Azim", title: "Tengku Putera" },
+          { position: "3", name: "Tengku Putera Shah", title: "Tengku Aris Bendahara" }
+        ]
       },
       orders: {
         breadcrumbCurrent: "Darjah Kebesaran & Bintang",
@@ -663,6 +751,41 @@ export const translations = {
           "Menyelaraskan tindak balas kerajaan kepada krisis dan bencana nasional",
           "Melantik anggota Jemaah Menteri dengan perkenan Yang di-Pertuan Agong",
         ],
+        archiveTitle: "Arkib Perdana Menteri Inderaloka",
+        governanceTimelineTitle: "Garis Masa Pentadbiran",
+        searchPlaceholder: "Cari mengikut nama, tahun, atau pencapaian...",
+        biographyLabel: "Biografi & Kerjaya",
+        achievementsLabel: "Pencapaian Utama",
+        pmArchive: [
+          {
+            name: "Dato' Sri Haji Anwar Ibrahim",
+            years: "2022 – Kini",
+            party: "Pakatan Madani",
+            portrait: "Portrait Anwar",
+            signature: "Signature Anwar",
+            bio: "Perdana Menteri ke-10 yang menerajui kerajaan perpaduan. Pentadbiran Baginda memberi tumpuan kepada reformasi institusi, tadbir urus yang telus, dan keadilan sosial.",
+            achievements: ["Inisiatif Malaysia Madani", "Reformasi Sistem Subsidi", "Pengukuhan Ringgit"],
+            honours: ["S.S.A.P.", "S.S.M.T.", "D.G.S.M."],
+            milestones: [
+              { year: "2022", event: "Pelantikan sebagai Perdana Menteri Ke-10" },
+              { year: "2023", event: "Pelancaran Kerangka Ekonomi Madani" }
+            ]
+          },
+          {
+            name: "Dato' Sri Ismail Sabri",
+            years: "2021 – 2022",
+            party: "Barisan Nasional",
+            portrait: "Portrait Ismail",
+            signature: "Signature Ismail",
+            bio: "Menerajui negara semasa tempoh peralihan pemulihan ekonomi dan pembukaan semula sempadan negara pasca-pandemik.",
+            achievements: ["Konsep Keluarga Malaysia", "RUU Larangan Ahli Parlimen Bertukar Parti"],
+            honours: ["D.M.N.", "S.S.A.P.", "S.P.M.K."],
+            milestones: [
+              { year: "2021", event: "Pelantikan sebagai Perdana Menteri Ke-9" },
+              { year: "2022", event: "Pembukaan semula sempadan antarabangsa" }
+            ]
+          }
+        ]
       },
       cabinet: {
         breadcrumbCurrent: "Jemaah Menteri",
@@ -1095,6 +1218,8 @@ export const translations = {
         { id: "s7", category: "Transport", title: "Driver's Licenses", desc: "Renew your license or schedule a driving test." },
         { id: "s8", category: "Transport", title: "Vehicle Registration", desc: "Register a new vehicle or transfer ownership." },
         { id: "s9", category: "Education", title: "Student Loans", desc: "Apply for state-sponsored education financing." },
+        { id: "healthcare", category: "Healthcare", title: "Healthcare Institutions", desc: "Access information about government hospitals and clinics nationwide." },
+        { id: "education", category: "Education", title: "Education Institutions", desc: "Information about public universities and government schools." },
       ],
     },
     news: {
@@ -1236,15 +1361,29 @@ export const translations = {
       pageDesc: "Official symbols representing the identity, history, and noble values of the people of Inderaloka.",
       symbolsLabel: "Official Symbols",
       sinceLabel: "Designated",
+      anthemLabel: "National Anthem",
+      showLyricsLabel: "Show Lyrics",
+      hideLyricsLabel: "Hide Lyrics",
+      anthemLyrics: [
+        "Blessed Land, Ancestral Heritage,",
+        "Inderaloka a Sovereign State.",
+        "People United, One Heart and Soul,",
+        "Guarding Sovereignty, Building the Nation.",
+        "",
+        "Under the Umbrella of Our Sovereign King,",
+        "Justice Upheld, Peace Engraved.",
+        "Let Us Advance, Continuously Serving,",
+        "For the Homeland That We Love."
+      ],
       symbols: [
-        { title: "National Flag — Jalur Inderaloka", since: "1957", desc: "Consisting of 14 alternating red and white stripes representing the 13 states and federal territory. A crescent moon and a 14-pointed gold star on a dark blue background symbolise Islam, unity, and constitutional monarchy." },
-        { title: "Coat of Arms", since: "1965", desc: "A shield adorned with symbols of the ancient royal sultanates. Two Malayan tigers as supporters and the national motto 'Unity Strengthens' inscribed below in Jawi and Roman script." },
-        { title: "National Flower — Hibiscus", since: "1960", desc: "Hibiscus rosa-sinensis with five vivid red petals. Each petal symbolises one of the principles of the National Creed. This flower blooms throughout Inderaloka year-round." },
-        { title: "National Animal — Malayan Tiger", since: "1974", desc: "Panthera tigris jacksoni, a symbol of bravery, strength, and agility. Featured on the coat of arms as supporters, representing the spirit and resilience of the people of Inderaloka." },
-        { title: "National Bird — Rhinoceros Hornbill", since: "1974", desc: "Rhinoplax vigil, known for its unique golden beak and casque. Symbolises the majesty of Inderaloka's natural heritage and the preservation of tropical rainforest legacy." },
-        { title: "National Fruit — Durian", since: "2018", desc: "Durio zibethinus, known as the King of Fruits. Symbolises Inderaloka's tropical abundance, the uniqueness of local culture, and the people's pride in the nation's natural produce." },
-        { title: "National Language — Malay", since: "1957", desc: "The Malay language is the official and national language of Inderaloka. It is used in all official matters, public education, and government administration throughout the country." },
-        { title: "National Anthem — Indera Mulia", since: "1957", desc: "The national anthem of Inderaloka, sung at all official state occasions. Its lyrics praise the nation's glory and offer prayers for the safety, prosperity, and well-being of the people." },
+        { id: "flag", title: "National Flag — Jalur Inderaloka", since: "1957", desc: "Consisting of 14 alternating red and white stripes representing the 13 states and federal territory. A crescent moon and a 14-pointed gold star on a dark blue background symbolise Islam, unity, and constitutional monarchy." },
+        { id: "coa", title: "Coat of Arms", since: "1965", desc: "A shield adorned with symbols of the ancient royal sultanates. Two Malayan tigers as supporters and the national motto 'Unity Strengthens' inscribed below in Jawi and Roman script." },
+        { id: "flower", title: "National Flower — Hibiscus", since: "1960", desc: "Hibiscus rosa-sinensis with five vivid red petals. Each petal symbolises one of the principles of the National Creed. This flower blooms throughout Inderaloka year-round." },
+        { id: "animal", title: "National Animal — Malayan Tiger", since: "1974", desc: "Panthera tigris jacksoni, a symbol of bravery, strength, and agility. Featured on the coat of arms as supporters, representing the spirit and resilience of the people of Inderaloka." },
+        { id: "bird", title: "National Bird — Rhinoceros Hornbill", since: "1974", desc: "Rhinoplax vigil, known for its unique golden beak and casque. Symbolises the majesty of Inderaloka's natural heritage and the preservation of tropical rainforest legacy." },
+        { id: "fruit", title: "National Fruit — Durian", since: "2018", desc: "Durio zibethinus, known as the King of Fruits. Symbolises Inderaloka's tropical abundance, the uniqueness of local culture, and the people's pride in the nation's natural produce." },
+        { id: "language", title: "National Language — Malay", since: "1957", desc: "The Malay language is the official and national language of Inderaloka. It is used in all official matters, public education, and government administration throughout the country." },
+        { id: "anthem", title: "National Anthem — Indera Mulia", since: "1957", desc: "The national anthem of Inderaloka, sung at all official state occasions. Its lyrics praise the nation's glory and offer prayers for the safety, prosperity, and well-being of the people." },
       ],
     },
     adminDivision: {
@@ -1392,6 +1531,40 @@ export const translations = {
           "Conferring honours and medals on the Royal Birthday",
           "Granting pardons and reprieve from sentences",
         ],
+        timelineTitle: "Historical Timeline of Yang di-Pertuan Agong",
+        biographyLabel: "Biography",
+        achievementsLabel: "State Achievements",
+        consortLabel: "Queen Consort",
+        reignLabel: "Reign Period",
+        standardLabel: "Royal Standard",
+        formerMonarchs: [
+          {
+            order: "XV",
+            name: "Tuanku Muhammad Al-Sultan",
+            reign: "2019 – 2024",
+            portrait: "Portrait XV",
+            standard: "Royal Standard XV",
+            bio: "His Majesty's reign was marked by political stability and post-pandemic economic recovery. He was highly active in promoting inter-ethnic harmony and national integration.",
+            achievements: ["National Economic Recovery Plan", "Digital Constitutional Empowerment"],
+            consort: "Sultanah Nurul Ain",
+            heir: "Tengku Hassanal",
+            events: ["World Expo 2020", "65th National Day Celebration"],
+            honours: ["D.K.", "D.M.N.", "S.M.N.", "S.S.M.P."]
+          },
+          {
+            order: "XIV",
+            name: "Tuanku Abdul Rahman II",
+            reign: "2014 – 2019",
+            portrait: "Portrait XIV",
+            standard: "Royal Standard XIV",
+            bio: "A scholar and patron of the arts, His Majesty led the international transformation of Inderaloka's cultural presence.",
+            achievements: ["Establishment of the National Heritage Archive", "Global Education Initiative"],
+            consort: "Sultanah Haminah",
+            heir: "Tengku Ahmad",
+            events: ["Visit Inderaloka Year 2014", "ASEAN Summit 2017"],
+            honours: ["D.K.", "D.K.M.", "D.M.N.", "P.S.M."]
+          }
+        ],
       },
       councilOfRegency: {
         breadcrumbCurrent: "Council of Regency",
@@ -1426,6 +1599,44 @@ export const translations = {
           { role: "Royal Prince", name: "Tengku Putera Azim", title: "Royal Prince", desc: "Serving as a senior officer in the Armed Forces of Inderaloka." },
           { role: "Queen Mother", name: "Tunku Embong Fatimah", title: "Queen Mother", desc: "Respected Queen Mother, actively engaged in charitable work and women's development." },
         ],
+        detailedMembers: [
+          {
+            name: "Tuanku Ibrahim Al-Amin",
+            title: "His Royal Highness Seri Paduka Baginda Yang di-Pertuan Agong XVI",
+            role: "Supreme Head of State",
+            portrait: "Portrait Ibrahim",
+            bio: "Installed in 2024, Tuanku Ibrahim is a symbol of unity and sovereignty. He has an extensive military background and education in political economy from the United Kingdom.",
+            education: "Royal Military Academy Sandhurst, UK; University of Oxford (PPE)",
+            military: "Field Marshal of the Armed Forces of Inderaloka",
+            patronages: ["Inderaloka Welfare Foundation", "Royal Arts Council"],
+            duties: ["Opening Parliament sessions", "Head of Islamic Religion", "Supreme Commander of the Armed Forces"],
+            honours: ["D.K.", "D.M.N.", "S.M.N.", "S.P.M.J."]
+          },
+          {
+            name: "Tunku Azizah Aminah Maimunah",
+            title: "Her Royal Highness Seri Paduka Baginda Raja Permaisuri Agong",
+            role: "Queen Consort",
+            portrait: "Portrait Azizah",
+            bio: "Known for Her tireless efforts in promoting traditional handicrafts and Inderaloka's culinary arts on the global stage.",
+            education: "National University of Inderaloka (Arts)",
+            military: "Colonel-in-Chief of the Royal Service Corps",
+            patronages: ["Girl Guides Association", "Inderaloka Fertility Foundation"],
+            duties: ["Patron of national welfare activities", "Representing the nation in humanitarian forums"],
+            honours: ["D.K.", "D.M.N.", "S.S.A.P."]
+          }
+        ],
+        householdDirectoryTitle: "Royal Household Directory",
+        householdDirectory: [
+          { office: "Office of the Private Secretary", head: "Dato' Sri Mohd Zakri", contact: "+603-2384 1100" },
+          { office: "Palace Protocol Department", head: "Dato' Haji Abdullah", contact: "+603-2384 1200" },
+          { office: "Religious Division", head: "Datuk Dr. Ahmad Azam", contact: "+603-2384 1300" }
+        ],
+        lineOfSuccessionTitle: "Line of Succession",
+        successionList: [
+          { position: "1", name: "Tuanku Ismail Idris", title: "Crown Prince of Inderaloka" },
+          { position: "2", name: "Tengku Putera Azim", title: "Royal Prince" },
+          { position: "3", name: "Tengku Putera Shah", title: "Tengku Aris Bendahara" }
+        ]
       },
       orders: {
         breadcrumbCurrent: "Orders & Decorations",
@@ -1671,6 +1882,41 @@ export const translations = {
           "Coordinating the government's response to national crises and disasters",
           "Appointing Cabinet members with the consent of the Yang di-Pertuan Agong",
         ],
+        archiveTitle: "Inderaloka Prime Ministers Archive",
+        governanceTimelineTitle: "Governance Timeline",
+        searchPlaceholder: "Search by name, years, or achievements...",
+        biographyLabel: "Biography & Career",
+        achievementsLabel: "Key Policy Achievements",
+        pmArchive: [
+          {
+            name: "Dato' Sri Haji Anwar Ibrahim",
+            years: "2022 – Present",
+            party: "Pakatan Madani",
+            portrait: "Portrait Anwar",
+            signature: "Signature Anwar",
+            bio: "The 10th Prime Minister leading a unity government. His administration focuses on institutional reform, transparent governance, and social justice.",
+            achievements: ["Malaysia Madani Initiative", "Subsidy System Reform", "Ringgit Strengthening"],
+            honours: ["S.S.A.P.", "S.S.M.T.", "D.G.S.M."],
+            milestones: [
+              { year: "2022", event: "Appointment as 10th Prime Minister" },
+              { year: "2023", event: "Launch of the Madani Economy Framework" }
+            ]
+          },
+          {
+            name: "Dato' Sri Ismail Sabri",
+            years: "2021 – 2022",
+            party: "Barisan Nasional",
+            portrait: "Portrait Ismail",
+            signature: "Signature Ismail",
+            bio: "Led the nation during the transition period of economic recovery and post-pandemic border reopening.",
+            achievements: ["Keluarga Malaysia Concept", "Anti-Party Hopping Bill"],
+            honours: ["D.M.N.", "S.S.A.P.", "S.P.M.K."],
+            milestones: [
+              { year: "2021", event: "Appointment as 9th Prime Minister" },
+              { year: "2022", event: "International border reopening" }
+            ]
+          }
+        ]
       },
       cabinet: {
         breadcrumbCurrent: "Cabinet",
