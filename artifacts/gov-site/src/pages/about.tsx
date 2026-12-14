@@ -22,8 +22,8 @@ export default function About() {
               <BreadcrumbItem><BreadcrumbPage className="text-primary">{a.breadcrumbCurrent}</BreadcrumbPage></BreadcrumbItem>
             </BreadcrumbList>
           </Breadcrumb>
-          <h1 className="font-serif text-4xl lg:text-5xl text-primary mb-6">{a.pageTitle}</h1>
-          <p className="text-muted-foreground text-lg max-w-2xl font-light">{a.pageDesc}</p>
+          <h1 className="font-serif text-3xl sm:text-4xl lg:text-5xl text-primary mb-6">{a.pageTitle}</h1>
+          <p className="text-muted-foreground text-base sm:text-lg max-w-2xl font-light">{a.pageDesc}</p>
         </div>
       </div>
 
